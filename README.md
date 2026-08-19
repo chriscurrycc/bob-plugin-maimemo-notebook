@@ -1,3 +1,5 @@
+
+
 <div>
   <h1 align="center">墨墨背单词云词本 Bob 插件</h1>
   <p align="center">
@@ -11,7 +13,7 @@
         <img alt="GitHub Repo stars" src="https://img.shields.io/badge/Maimemo-Notebook-brightgreen?style=flat">
     </a>
     <a href="https://github.com/chriscurrycc/bob-plugin-maimemo-notebook/releases">
-        <img alt="GitHub Repo stars" src="https://img.shields.io/badge/langurage-TypeScript-brightgreen?style=flat&color=blue">
+        <img alt="GitHub Repo stars" src="https://img.shields.io/badge/language-TypeScript-brightgreen?style=flat&color=blue">
     </a>
   </p>
 </div>
